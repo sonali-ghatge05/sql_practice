@@ -1,6 +1,6 @@
 use college;
 drop table student;
-create table student (
+create table student (   --this creates the table
 	rollno int primary key,
     name varchar(50),
     marks int not null,
@@ -8,7 +8,7 @@ create table student (
     city varchar(50)
 );
 
-insert into student
+insert into student --how to insert in a table
 (rollno, name, marks, grade, city)
 values
 (101, "anil", 78, "C", "Pune"),
@@ -18,7 +18,7 @@ values
 (105, "emanuel", 12, "F", "Delhi"),
 (106, "farah", 82, "B", "Banglore");
 
-select name, marks from student;
+select name, marks from student; --for displaying table
 select * from student;
 select distinct city from student;
 select * from student where marks>=80;
